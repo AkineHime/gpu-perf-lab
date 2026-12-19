@@ -1,8 +1,10 @@
 # GPU Perf Lab
 
-Hand-written CUDA matrix-multiply (SGEMM) kernels, optimized step by step from a
-naive kernel to **94% of cuBLAS**. An animated dashboard runs them live, places
-them on a measured roofline, and streams GPU telemetry while they run.
+Makes a graphics card multiply large matrices 67 times faster, one explained step at a time, until it reaches **94% of the speed of NVIDIA's own library**.
+
+Matrix multiplication is the main work inside AI models. This project has six hand-written CUDA versions of it, and a live dashboard that runs them and shows what limits each one.
+
+The order of the steps follows [Simon Boehm's article](https://siboehm.com/articles/22/CUDA-MMM). The benchmarks, dashboard and measurements are my own.
 
 ![Dashboard during a run](docs/dashboard-running.jpg)
 
